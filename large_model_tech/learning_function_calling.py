@@ -9,7 +9,7 @@ def send_messages(messages):
     return response.choices[0].message
 
 client = OpenAI(
-    api_key="sk-fa13e5a983e548d9a2a7c8885ef50935",
+    api_key="xxxxxxxx",
     base_url="https://api.deepseek.com"
 )
 

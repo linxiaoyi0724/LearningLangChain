@@ -2,8 +2,8 @@
 import os
 from openai import OpenAI
 
-# 将DEEPSEEK_API_KEY设置到环境变量中
-os.environ['DEEPSEEK_API_KEY'] = 'xxxxxx'
+# 去deepseek 官网购买tokern,并将DEEPSEEK_API_KEY设置到环境变量中
+os.environ['DEEPSEEK_API_KEY'] = 'xxxxxxxxxxx'
 
 client = OpenAI(api_key=os.environ['DEEPSEEK_API_KEY'], base_url="https://api.deepseek.com")
 
